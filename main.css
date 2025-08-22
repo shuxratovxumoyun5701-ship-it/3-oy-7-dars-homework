@@ -1,0 +1,27 @@
+@import url('./css/header.css');
+@import url('./css/section.css');
+@import url('./css/footer.css');
+@import url('./css2/section.css');
+@import url('./css2/header.css');
+@import url('./css2/sectiontwo.css');
+@import url('./css2/footertwo.css');
+
+
+
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+    font-family: 'Roboto';
+}
+
+.container {
+    width: 100%;
+    width: 85%;
+    margin: 0 auto;
+}

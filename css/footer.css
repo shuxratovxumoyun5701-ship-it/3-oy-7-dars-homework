@@ -1,0 +1,28 @@
+footer {
+    background-color: #F3D7B7;
+}
+
+.footer-nav {
+    padding: 62px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.footer-list li a {
+    color: #333333;
+    font-size: 16px;
+}
+
+.footer-img-logo {
+    width: 170px;
+    display: flex;
+    justify-content: space-between;
+}
